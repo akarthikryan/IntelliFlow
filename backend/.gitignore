@@ -1,18 +1,24 @@
-@"
+
 # Python
 __pycache__/
-*.pyc
-.env/
-env/
+*.py[cod]
+*.pyo
 
-# Environment
+# Python virtual environments
+env/
+venv/
+.venv/
+ENV/
+
+# Environment variables
 .env
 .env.*
 !.env.example
 
-# Node
+# Node / React
 node_modules/
 dist/
+build/
 
 # IDE
 .vscode/
@@ -29,4 +35,3 @@ htmlcov/
 # OS
 .DS_Store
 Thumbs.db
-"@ | Set-Content .gitignore
